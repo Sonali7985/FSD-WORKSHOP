@@ -13,3 +13,6 @@ Promise.then(result =>{
 .catch(error=>{
     console.log(error);
 });
+// promise.then(result=>{
+//     console.log(result)
+// })
