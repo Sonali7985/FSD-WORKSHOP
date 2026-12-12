@@ -10,6 +10,7 @@
 // console.log(message);
 // function scope
 // blockscope
+// if(true){
 if(true){
     let a=10;
     let b=20;
