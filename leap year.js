@@ -1,3 +1,5 @@
+
+// Check if a year is a leap year
 let s = 3 * 2.00;
 document.write(s);
 document.write("<br>");
