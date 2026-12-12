@@ -85,4 +85,5 @@ function Start() {
     console.log(name);
 }
 
+// start();
 Start();
