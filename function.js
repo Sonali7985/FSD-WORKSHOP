@@ -96,3 +96,6 @@ function add(a, b) {
 }
 
 console.log(add(5, 3));
+// function calculate(a, b, operation) {
+//     return operation(a, b);
+// }
