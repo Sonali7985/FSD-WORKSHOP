@@ -87,3 +87,4 @@ const promise = new Promise((resolve,reject)=>{
         reject("Operation failed!");
     }
 });
+// Fetch API
