@@ -102,4 +102,4 @@ const student={
 };
 let p1=person.greet.bind(student);
 console.log(p1());
-
+// const promise = new Promise((resolve,reject)=>{
